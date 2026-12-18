@@ -1,0 +1,24 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M31 22C31 23.6569 29.6569 25 28 25H27V10C27 9.27125 26.8044 8.58845 26.4639 8H31V22Z" fill="url(#paint0_radial_3193_30052)"/>
+<path d="M28 1C29.6569 1 31 2.34315 31 4V7H25.6445C24.9395 6.37802 24.0141 6 23 6H7V4C7 2.34315 8.34315 1 10 1H28ZM20 3C19.4477 3 19 3.44772 19 4C19 4.55228 19.4477 5 20 5C20.5523 5 21 4.55228 21 4C21 3.44772 20.5523 3 20 3ZM24 3C23.4477 3 23 3.44772 23 4C23 4.55228 23.4477 5 24 5C24.5523 5 25 4.55228 25 4C25 3.44772 24.5523 3 24 3ZM28 3C27.4477 3 27 3.44772 27 4C27 4.55228 27.4477 5 28 5C28.5523 5 29 4.55228 29 4C29 3.44772 28.5523 3 28 3Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_radial_3193_30052)"/>
+<path d="M25 29C25 30.6569 23.6569 32 22 32H4C2.34315 32 1 30.6569 1 29V15H25V29Z" fill="url(#paint2_radial_3193_30052)"/>
+<path d="M22 8C23.6569 8 25 9.34315 25 11V14H1V11C1 9.34315 2.34315 8 4 8H22ZM14 10C13.4477 10 13 10.4477 13 11C13 11.5523 13.4477 12 14 12C14.5523 12 15 11.5523 15 11C15 10.4477 14.5523 10 14 10ZM18 10C17.4477 10 17 10.4477 17 11C17 11.5523 17.4477 12 18 12C18.5523 12 19 11.5523 19 11C19 10.4477 18.5523 10 18 10ZM22 10C21.4477 10 21 10.4477 21 11C21 11.5523 21.4477 12 22 12C22.5523 12 23 11.5523 23 11C23 10.4477 22.5523 10 22 10Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint3_radial_3193_30052)"/>
+<defs>
+<radialGradient id="paint0_radial_3193_30052" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 25.0385 -24.3078 58.7854 3.88462 3.38462)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E1F0CF"/>
+<stop offset="1" stop-color="#D4E3C4"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3193_30052" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 25.0385 -24.3078 58.7854 3.88462 3.38462)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E1F0CF"/>
+<stop offset="1" stop-color="#D4E3C4"/>
+</radialGradient>
+<radialGradient id="paint2_radial_3193_30052" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 25.0385 -24.3078 58.7854 3.88462 3.38462)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E1F0CF"/>
+<stop offset="1" stop-color="#D4E3C4"/>
+</radialGradient>
+<radialGradient id="paint3_radial_3193_30052" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 25.0385 -24.3078 58.7854 3.88462 3.38462)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E1F0CF"/>
+<stop offset="1" stop-color="#D4E3C4"/>
+</radialGradient>
+</defs>
+</svg>

@@ -1,0 +1,41 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path d="M17.1457 30.9581C16.7742 30.9856 16.3989 31 16.0205 31C15.642 31 15.2668 30.9856 14.8953 30.9581H17.1457Z" fill="url(#paint0_radial_3193_30151)"/>
+<path d="M14.866 5.53715H17.1769V1.00098C20.4452 1.2498 23.4204 2.54546 25.7699 4.5523L22.8965 7.42787L24.5296 9.06215L27.408 6.18267C29.4284 8.52949 30.735 11.5077 30.9932 14.7811H26.4202V17.0921H31C30.7593 20.3773 29.4613 23.3678 27.446 25.7276L24.5296 22.8121L22.8965 24.4454L25.8157 27.3658C23.4592 29.395 20.4664 30.7047 17.1769 30.9551V26.3361H14.866V30.9561C11.5759 30.706 8.58216 29.3962 6.22523 27.3668L9.14743 24.4454L7.51326 22.8121L4.59497 25.7286C2.57948 23.3687 1.28166 20.3775 1.04095 17.0921H5.62266V14.7811H1.04778C1.30598 11.5075 2.61335 8.52955 4.63397 6.18267L7.51326 9.06215L9.14743 7.42787L6.27106 4.55132C8.62094 2.54428 11.5972 1.24848 14.866 1V5.53715Z" fill="url(#paint1_radial_3193_30151)"/>
+<path d="M1.00098 16.0556C1.00085 16.03 1 16.0042 1 15.9785C1 15.9525 1.00084 15.9265 1.00098 15.9005V16.0556Z" fill="url(#paint2_radial_3193_30151)"/>
+<g filter="url(#filter0_f_3193_30151)">
+<path d="M17 11C20.3137 11 23 13.6863 23 17C23 20.3137 20.3137 23 17 23C13.6863 23 11 20.3137 11 17C11 13.6863 13.6863 11 17 11ZM17 13C14.7909 13 13 14.7909 13 17C13 19.2091 14.7909 21 17 21C19.2091 21 21 19.2091 21 17C21 14.7909 19.2091 13 17 13ZM17 15C18.1046 15 19 15.8954 19 17C19 18.1046 18.1046 19 17 19C15.8954 19 15 18.1046 15 17C15 15.8954 15.8954 15 17 15Z" fill="#CFA4A4"/>
+</g>
+<use xlink:href="#stroke0_3193_30151" fill="url(#paint3_linear_3193_30151)"/>
+<mask id="stroke1_3193_30151" fill="white">
+<use xlink:href="#stroke0_3193_30151"/>
+</mask>
+<path d="M16 10C19.3137 10 22 12.6863 22 16C22 19.3137 19.3137 22 16 22C12.6863 22 10 19.3137 10 16C10 12.6863 12.6863 10 16 10ZM16 12C13.7909 12 12 13.7909 12 16C12 18.2091 13.7909 20 16 20C18.2091 20 20 18.2091 20 16C20 13.7909 18.2091 12 16 12ZM16 14C17.1046 14 18 14.8954 18 16C18 17.1046 17.1046 18 16 18C14.8954 18 14 17.1046 14 16C14 14.8954 14.8954 14 16 14Z" stroke="url(#paint4_linear_3193_30151)" mask="url(#stroke1_3193_30151)"/>
+<defs>
+<filter id="filter0_f_3193_30151" x="9" y="9" width="16" height="16" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_3193_30151"/>
+</filter>
+<radialGradient id="paint0_radial_3193_30151" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 24.2308 -24.3078 56.8891 3.88462 3.30769)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9CCC8"/>
+<stop offset="1" stop-color="#EFC1BD"/>
+</radialGradient>
+<radialGradient id="paint1_radial_3193_30151" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 24.2308 -24.3078 56.8891 3.88462 3.30769)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9CCC8"/>
+<stop offset="1" stop-color="#EFC1BD"/>
+</radialGradient>
+<radialGradient id="paint2_radial_3193_30151" cx="0" cy="0" r="1" gradientTransform="matrix(24.2308 24.2308 -24.3078 56.8891 3.88462 3.30769)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F9CCC8"/>
+<stop offset="1" stop-color="#EFC1BD"/>
+</radialGradient>
+<linearGradient id="paint3_linear_3193_30151" x1="16" y1="10" x2="16" y2="22" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FEE5E4"/>
+<stop offset="1" stop-color="#FFD1D0"/>
+</linearGradient>
+<linearGradient id="paint4_linear_3193_30151" x1="16" y1="10" x2="16" y2="22" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFECEC"/>
+<stop offset="1" stop-color="#FFDFDE"/>
+</linearGradient>
+<path id="stroke0_3193_30151" d="M16 10C19.3137 10 22 12.6863 22 16C22 19.3137 19.3137 22 16 22C12.6863 22 10 19.3137 10 16C10 12.6863 12.6863 10 16 10ZM16 12C13.7909 12 12 13.7909 12 16C12 18.2091 13.7909 20 16 20C18.2091 20 20 18.2091 20 16C20 13.7909 18.2091 12 16 12ZM16 14C17.1046 14 18 14.8954 18 16C18 17.1046 17.1046 18 16 18C14.8954 18 14 17.1046 14 16C14 14.8954 14.8954 14 16 14Z"/>
+</defs>
+</svg>
